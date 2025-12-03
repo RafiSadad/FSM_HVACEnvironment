@@ -1,0 +1,14 @@
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\bin\Debug\net8.0\EnvironmentalControlSystem.exe
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\bin\Debug\net8.0\EnvironmentalControlSystem.deps.json
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\bin\Debug\net8.0\EnvironmentalControlSystem.runtimeconfig.json
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\bin\Debug\net8.0\EnvironmentalControlSystem.dll
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\bin\Debug\net8.0\EnvironmentalControlSystem.pdb
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.AssemblyInfo.cs
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.dll
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\refint\EnvironmentalControlSystem.dll
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.pdb
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\EnvironmentalControlSystem.genruntimeconfig.cache
+C:\Users\admin\source\repos\EnvironmentalControlSystem\EnvironmentalControlSystem\obj\Debug\net8.0\ref\EnvironmentalControlSystem.dll
